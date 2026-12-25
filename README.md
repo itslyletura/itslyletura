@@ -9,36 +9,62 @@
 
 </div>
 
-## ◈ 01 / About the human
+## ◈ 01 / About The Human
 
 Hey, I'm **Lyle Tura**. I love sleeping, reading, listening to music, and being in my own little space. I'm learning to come out of my shell, welcome unfamiliar opportunities, and become a better version of myself — even when it feels scary.
 
-| ☾ My comfort zone | ✦ My current quest |
+| ☾ My Comfort Zone | ✦ My Current Quest |
 | :--- | :--- |
-| Sleep · Books · Music · Solitude | Explore · Learn · Take chances · Grow |
+| Sleep · Books · Music · Solitude | Explore · Learn · Take Chances · Grow |
 
 > **Do it scared.**  
 > If others can do it, why can't I?
 
-## ♫ 02 / Soundtrack & presence
+## ♫ 02 / Soundtrack & Presence
 
-| Spotify | Discord & gaming |
+| Spotify | Discord & Gaming |
 | :---: | :---: |
 | Awaiting connection | Awaiting connection |
 
 <!-- Replace the row above with your generated Spotify and Discord image cards when connected. See SETUP.md. -->
 
-## ◇ 03 / Contribution universe
 
-<div align="center">
-<img src="assets/worlds.svg" width="100%" alt="Pixel garden, dungeon and arcade worlds" />
-<img src="assets/garden.svg" width="100%" alt="Contribution garden, generated from public activity when available" />
-</div>
+## ◇ 03 / Contribution Universe
 
-| 🌱 Garden | 🗝 Dungeon | 👾 Bomber arena |
-| :---: | :---: | :---: |
-| Grow at your own pace | Explore the unknown | Clear the pixel maze |
-| [Play garden](https://itslyletura.github.io/itslyletura/#garden) | [Play dungeon](https://itslyletura.github.io/itslyletura/#dungeon) | [Play arena](https://itslyletura.github.io/itslyletura/#arena) |
+<table>
+  <tr>
+    <td width="33%" align="center">
+      <a href="https://itslyletura.github.io/itslyletura/#garden">
+        <img src="assets/garden-preview.png" width="100%" alt="Contribution Garden">
+      </a>
+      <br><br>
+      <i>Grow at your own pace.</i>
+      <br><br>
+      <a href="https://itslyletura.github.io/itslyletura/#garden">Play garden ↗</a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://itslyletura.github.io/itslyletura/#dungeon">
+        <img src="assets/dungeon-preview.png" width="100%" alt="Contribution Dungeon">
+      </a>
+      <br><br>
+      <i>Explore the unknown.</i>
+      <br><br>
+      <a href="https://itslyletura.github.io/itslyletura/#dungeon">Play dungeon ↗</a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://itslyletura.github.io/itslyletura/#arena">
+        <img src="assets/arena-preview.png" width="100%" alt="Bomber Arena">
+      </a>
+      <br><br>
+      <i>Break your own barriers.</i>
+      <br><br>
+      <a href="https://itslyletura.github.io/itslyletura/#arena">Play arena ↗</a>
+    </td>
+  </tr>
+</table>
+
+<sub>A glimpse of what consistent growth could become. Previews use simulated contribution data.</sub>
+
 
 ## ⌘ 04 / Terminal
 
@@ -52,7 +78,7 @@ Explore. Learn. Grow. Repeat.
 [Open interactive terminal, live clock and weather](https://itslyletura.github.io/itslyletura/#terminal)
 
 <details>
-<summary>✦ A little secret</summary>
+<summary>✦ A Little Secret</summary>
 
 You don't need to feel ready to begin. Try typing `scared` in my terminal.
 
