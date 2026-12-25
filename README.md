@@ -24,7 +24,7 @@ Hey, I'm **Lyle Tura**. I love sleeping, reading, listening to music, and being 
 
 | Spotify | Discord & Gaming |
 | :---: | :---: |
-| Awaiting connection | Awaiting connection |
+| [![Spotify Now Playing](https://spotify-github-profile.kittinanx.com/api/view?uid=31qnucjeu57fvhhy6gjd2grd6nty&cover_image=true&theme=novatorem&show_offline=false&background_color=101019&border_radius=12&bar_color=cbb7ef&bar_color_cover=false)](https://open.spotify.com/)| Awaiting connection |
 
 <!-- Replace the row above with your generated Spotify and Discord image cards when connected. See SETUP.md. -->
 
