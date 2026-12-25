@@ -24,7 +24,7 @@ Hey, I'm **Lyle Tura**. I love sleeping, reading, listening to music, and being 
 
 | Spotify | Discord & Gaming |
 | :---: | :---: |
-| [![Spotify Now Playing](https://spotify-github-profile.kittinanx.com/api/view?uid=31qnucjeu57fvhhy6gjd2grd6nty&cover_image=true&theme=novatorem&show_offline=false&background_color=101019&border_radius=12&bar_color=cbb7ef&bar_color_cover=false)](https://open.spotify.com/)| Awaiting connection |
+| [![Spotify Now Playing](https://spotify-github-profile.kittinanx.com/api/view?uid=31qnucjeu57fvhhy6gjd2grd6nty&cover_image=true&theme=novatorem&show_offline=false&background_color=101019&border_radius=12&bar_color=cbb7ef&bar_color_cover=false)](https://open.spotify.com/)| <a href="https://discord.com/users/935977666476146779"><img width="300" src="https://lanyard.cnrad.dev/api/935977666476146779?theme=dark&bg=0d1117&borderRadius=0px&hideTag=true&hideDecoration=true&hideBadges=true&hideSpotify=true" alt="Discord Presence"></a> |
 
 <!-- Replace the row above with your generated Spotify and Discord image cards when connected. See SETUP.md. -->
 
