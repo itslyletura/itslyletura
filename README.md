@@ -4,9 +4,6 @@
 
 **Quiet by nature. Curious by choice. Growing at my own pace.**
 
-[![Enter LYLE.OS](https://img.shields.io/badge/ENTER_LYLE.OS-29243d?style=for-the-badge&logo=github&logoColor=cbb7ef)](https://itslyletura.github.io/itslyletura/)
-[![Guestbook](https://img.shields.io/badge/SIGN_GUESTBOOK-29243d?style=for-the-badge&logo=github&logoColor=cbb7ef)](https://github.com/itslyletura/itslyletura/issues/new?title=Guestbook%20entry&body=Leave%20a%20little%20note%20here.)
-
 </div>
 
 ## ◈ About The Human
