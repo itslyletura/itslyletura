@@ -9,7 +9,7 @@
 
 </div>
 
-## ◈ 01 / About The Human
+## ◈ About The Human
 
 Hey, I'm **Lyle Tura**. I love sleeping, reading, listening to music, and being in my own little space. I'm learning to come out of my shell, welcome unfamiliar opportunities, and become a better version of myself — even when it feels scary.
 
@@ -20,7 +20,7 @@ Hey, I'm **Lyle Tura**. I love sleeping, reading, listening to music, and being 
 > **Do it scared.**  
 > If others can do it, why can't I?
 
-## ♫ 02 / Soundtrack & Presence
+## ♫ Soundtrack & Presence
 
 | Spotify | Discord & Gaming |
 | :---: | :---: |
@@ -28,59 +28,6 @@ Hey, I'm **Lyle Tura**. I love sleeping, reading, listening to music, and being 
 
 <!-- Replace the row above with your generated Spotify and Discord image cards when connected. See SETUP.md. -->
 
-
-## ◇ 03 / Contribution Universe
-
-<table>
-  <tr>
-    <td width="33%" align="center">
-      <a href="https://itslyletura.github.io/itslyletura/#garden">
-        <img src="assets/garden-preview.png" width="100%" alt="Contribution Garden">
-      </a>
-      <br><br>
-      <i>Grow at your own pace.</i>
-      <br><br>
-      <a href="https://itslyletura.github.io/itslyletura/#garden">Play garden ↗</a>
-    </td>
-    <td width="33%" align="center">
-      <a href="https://itslyletura.github.io/itslyletura/#dungeon">
-        <img src="assets/dungeon-preview.png" width="100%" alt="Contribution Dungeon">
-      </a>
-      <br><br>
-      <i>Explore the unknown.</i>
-      <br><br>
-      <a href="https://itslyletura.github.io/itslyletura/#dungeon">Play dungeon ↗</a>
-    </td>
-    <td width="33%" align="center">
-      <a href="https://itslyletura.github.io/itslyletura/#arena">
-        <img src="assets/arena-preview.png" width="100%" alt="Bomber Arena">
-      </a>
-      <br><br>
-      <i>Break your own barriers.</i>
-      <br><br>
-      <a href="https://itslyletura.github.io/itslyletura/#arena">Play arena ↗</a>
-    </td>
-  </tr>
-</table>
-
-<sub>A glimpse of what consistent growth could become. Previews use simulated contribution data.</sub>
-
-
-## ⌘ 04 / Terminal
-
-```text
-lyle@universe:~$ whoami
-Someone becoming someone better.
-lyle@universe:~$ next
-Explore. Learn. Grow. Repeat.
-```
-
-[Open interactive terminal, live clock and weather](https://itslyletura.github.io/itslyletura/#terminal)
-
-<details>
-<summary>✦ A Little Secret</summary>
-
-You don't need to feel ready to begin. Try typing `scared` in my terminal.
 
 </details>
 
